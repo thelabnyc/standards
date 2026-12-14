@@ -54,7 +54,7 @@ This package provides configuration files that are consumed by other projects:
 
 The package uses TypeScript to compile `.mts` source files to `.mjs` JavaScript output files. The build:
 
-- Extends `@tsconfig/node24/tsconfig.json`
+- Extends `@tsconfig/node26/tsconfig.json`
 - Generates declaration files (`.d.ts`, `.d.mts`)
 - Ignores `.d.ts` and `.d.mts` files from linting (see `eslint.mjs:11`)
 
