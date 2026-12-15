@@ -1,5 +1,12 @@
 # Changes
 
+## v0.6.1 (2026-12-14)
+
+### Fix
+
+- **deps**: accept @trivago/prettier-plugin-sort-imports v6 or v7
+- **deps**: update dependency @trivago/prettier-plugin-sort-imports to v7
+
 ## v0.6.0 (2026-11-19)
 
 ### Feat
