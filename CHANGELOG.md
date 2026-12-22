@@ -1,12 +1,14 @@
 # Changes
 
+## v0.7.1 (2026-12-22)
+
 ## v0.7.0 (2026-12-22)
 
 ### BREAKING CHANGE
 
 - stylelint 18 does not accept paths without an extension.
-Extend "@thelabnyc/standards/stylelint.config.js" in .stylelintrc.json.
-Node 22.22.2, 24.15 or 26 is now the minimum.
+  Extend "@thelabnyc/standards/stylelint.config.js" in .stylelintrc.json.
+  Node 22.22.2, 24.15 or 26 is now the minimum.
 
 ### Feat
 
