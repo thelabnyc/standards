@@ -76,6 +76,6 @@ fi
 # Setup Stylelint
 cat > ".stylelintrc.json"<< EOF
 {
-    "extends": "@thelabnyc/standards/stylelint.config"
+    "extends": "@thelabnyc/standards/stylelint.config.js"
 }
 EOF

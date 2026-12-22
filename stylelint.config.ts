@@ -1,11 +1,11 @@
-import { Config } from "stylelint";
+import type { Config } from "stylelint";
 
 const config: Config = {
     extends: [
         "stylelint-config-standard-scss",
         "stylelint-config-prettier-scss",
     ],
-    plugins: ["@thelabnyc/standards/rules/stylelint"],
+    plugins: ["@thelabnyc/standards/rules/stylelint/index.js"],
     rules: {
         // Built-in rule tweaks
         "media-feature-range-notation": null,
