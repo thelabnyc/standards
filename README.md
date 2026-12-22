@@ -154,12 +154,12 @@ module.exports = {
 
 Docs: [Stylelint](https://stylelint.io/)
 
-Add a stylelint config file that extends `@thelabnyc/standards/rules/stylelint`.
+Add a stylelint config file that extends `@thelabnyc/standards/stylelint.config.js`. Include the `.js`: Stylelint 18 does not accept paths without an extension.
 
 Example `.stylelintrc.json`:
 
 ```json
 {
-    "extends": "@thelabnyc/standards/stylelint.config"
+    "extends": "@thelabnyc/standards/stylelint.config.js"
 }
 ```
