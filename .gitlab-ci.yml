@@ -17,7 +17,7 @@ include:
   - component: gitlab.com/thelabnyc/thelab-ci-components/publish-to-npm@0.12.0
 
 .base_job: &base_job
-  image: registry.gitlab.com/thelabnyc/python:3.15-node26@sha256:13c79e92e90e2a7972d0555628c7f04e74973f6206dac33eba4782fe49f49705
+  image: registry.gitlab.com/thelabnyc/python:3.15-node26@sha256:9af98762a8e7cc3b2b6410e96f846e364cff5a415301cce7277da1172c241c60
   before_script:
     - npm ci
   variables:
